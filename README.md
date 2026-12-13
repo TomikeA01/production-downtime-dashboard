@@ -13,9 +13,8 @@ SQL Server and Power BI analysis of production downtime for a manufacturing comp
 Six actions: cleaning windows, real-time inventory alerts, preventive maintenance, no overlapping batches, operator training and a monthly review with early warnings.
 
 ## Files
-- report.pdf: full written report
-- slides.pdf: presentation
-- downtime_analysis.sql: data profiling, unpivoting and validation
-- screenshots/: dashboard pages
+- `Production Downtime Analysis.sql`: SQL data profiling, transformation and validation.
+- `Production Downtime Visualisation.pbix`: Power BI dashboard and interactive analysis.
+- `Evaluating Production Bottlenecks - Recommendations.pdf`: Presentation of key findings and operational recommendations.
 
 Tools: SQL Server, Power BI, PowerPoint
