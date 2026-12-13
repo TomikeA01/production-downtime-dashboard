@@ -1,7 +1,7 @@
 # Production Downtime Analysis
 Amdari project
 
-SQL Server and Power BI analysis of production downtime for a simulated manufacturer, covering 645 batches and 885 downtime events (March to August 2025).
+SQL Server and Power BI analysis of production downtime for a manufacturing company, covering 645 batches and 885 downtime events (March to August 2025).
 
 ## Key findings
 - 56% of batches were delayed (363 of 645)
