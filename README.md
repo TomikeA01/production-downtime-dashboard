@@ -1,5 +1,5 @@
 # Production Downtime Analysis
-Amdari programme project (simulated business case)
+Amdari project
 
 SQL Server and Power BI analysis of production downtime for a simulated manufacturer, covering 645 batches and 885 downtime events (March to August 2025).
 
